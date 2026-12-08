@@ -14,7 +14,7 @@ jobs:
     environment: CI
 
     env:
-      SONAR_ORGANIZATION: RobertoGomess
+      SONAR_ORGANIZATION: roberto1250
       SONAR_PROJECT_KEY: RobertoGomess_FIAP-SOAT28-Tech-Challenge
       SONAR_COVERAGE_EXCLUSIONS: >-
         **/Oficina.Api/Conventions/**,**/Oficina.Api/Extensions/*,**/Oficina.Api/Filters/**,**/Oficina.Api/DTO/**,
